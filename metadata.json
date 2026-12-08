@@ -1,0 +1,6 @@
+{
+  "name": "LAKSHMI Architects & Construction",
+  "description": "Architectural design, AutoCAD 2D floor plans, 3D architectural renders, interior design, exterior elevations, Revit BIM modeling, and construction consultation by S. Tarak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
